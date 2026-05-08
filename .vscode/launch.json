@@ -1,0 +1,28 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+
+        {
+            "name": "test demo_real_robot",
+            "python": "/home/ariel/miniconda3/envs/robodiff/bin/python",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/home/ariel/diffusion_policy_test/demo_real_robot.py",
+            "console": "integratedTerminal",
+            "args": ["-o", "/home/ariel/diffusion_policy_test/data/test", "--robot_ip", "192.168.10.75"]
+        },
+
+        {
+            "name": "eval",
+            "python": "/home/ariel/miniconda3/envs/robodiff/bin/python",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/home/ariel/diffusion_policy_test/eval_real_robot.py",
+            "console": "integratedTerminal",
+            "args": ["-i", "/media/ariel/gmx/dataset_real_120_output/latest.ckpt", "-o", "/media/ariel/gmx/outputs", "--robot_ip", "192.168.10.75", "-p"]
+        }
+    ]
+}
